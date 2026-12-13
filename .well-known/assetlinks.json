@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.daymaker118.twa",
+    "sha256_cert_fingerprints": ["73:EC:87:B7:6F:08:59:98:25:A4:1F:48:73:93:A5:C9:E1:DC:39:71:F3:6B:ED:F6:6D:27:44:46:53:2E:08:00"]
+  }
+}]
